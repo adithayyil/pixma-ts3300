@@ -1,0 +1,10 @@
+<?xml version="1.0" encoding="utf-8" ?>
+<cmd xmlns:ivec="http://www.canon.com/ns/cmd/2008/07/common/">
+<ivec:contents>
+<ivec:operation>GetJobIDListResponse</ivec:operation>
+<ivec:param_set servicetype="print">
+<ivec:response>NG</ivec:response>
+<ivec:response_detail>NotSupportOperation</ivec:response_detail>
+</ivec:param_set>
+</ivec:contents>
+</cmd>

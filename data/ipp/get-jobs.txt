@@ -1,0 +1,6 @@
+    Get-Jobs completed                                                   [PASS]
+        job-name (nameWithoutLanguage) = <job-name>
+        job-originating-host-name (nameWithoutLanguage) = 192.168.114.1
+        job-originating-user-name (nameWithoutLanguage) = <user>
+        job-id (integer) = 1
+        job-state (enum) = completed

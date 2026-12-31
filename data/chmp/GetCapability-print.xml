@@ -1,0 +1,96 @@
+<?xml version="1.0" encoding="utf-8" ?>
+<cmd xmlns:ivec="http://www.canon.com/ns/cmd/2008/07/common/"
+xmlns:vcn="http://www.canon.com/ns/cmd/2008/07/canon/">
+<ivec:contents>
+<ivec:operation>GetCapabilityResponse</ivec:operation>
+<ivec:param_set servicetype="print">
+<ivec:response>OK</ivec:response>
+<ivec:response_detail/>
+<ivec:support_data_format>JPEG,RAW,JPEGPAGE,PWGRaster</ivec:support_data_format>
+<ivec:max_pixels>9600,19200</ivec:max_pixels>
+<ivec:min_pixels>16,16</ivec:min_pixels>
+<ivec:jobname/>
+<ivec:username/>
+<ivec:computername/>
+<ivec:job_description/>
+<ivec:mismatch_mode>auto,none</ivec:mismatch_mode>
+<ivec:datetime/>
+<vcn:host_environment>windows,mac,linux,windows_mobile,ios,android,other</vcn:host_environment>
+<ivec:papersize>na_index-4x6_4x6in,na_5x7_5x7in,na_letter_8.5x11in,iso_a5_148x210mm,iso_a4_210x297mm,jis_b5_182x257mm,jpn_hagaki_100x148mm,custom_canon_89x127mm,custom_canon_127x178mm,custom_canon_127x127mm,na_legal_8.5x14in</ivec:papersize>
+<ivec:printarea_border papersize="na_index-4x6_4x6in">2239,3411</ivec:printarea_border>
+<ivec:printarea_border papersize="na_5x7_5x7in">2839,4011</ivec:printarea_border>
+<ivec:printarea_border papersize="na_letter_8.5x11in">4800,6411</ivec:printarea_border>
+<ivec:printarea_border papersize="iso_a5_148x210mm">3335,4771</ivec:printarea_border>
+<ivec:printarea_border papersize="iso_a4_210x297mm">4800,6826</ivec:printarea_border>
+<ivec:printarea_border papersize="jis_b5_182x257mm">4138,5881</ivec:printarea_border>
+<ivec:printarea_border papersize="jpn_hagaki_100x148mm">2201,3307</ivec:printarea_border>
+<ivec:printarea_border papersize="custom_canon_89x127mm">1941,2811</ivec:printarea_border>
+<ivec:printarea_border papersize="custom_canon_127x178mm">2839,4015</ivec:printarea_border>
+<ivec:printarea_border papersize="custom_canon_127x127mm">2716,2716</ivec:printarea_border>
+<ivec:printarea_border papersize="na_legal_8.5x14in">4800,8211</ivec:printarea_border>
+<ivec:printarea_borderless papersize="na_index-4x6_4x6in">2532,3765</ivec:printarea_borderless>
+<ivec:printarea_borderless papersize="na_5x7_5x7in">3132,4365</ivec:printarea_borderless>
+<ivec:printarea_borderless papersize="jpn_hagaki_100x148mm">2494,3661</ivec:printarea_borderless>
+<ivec:printarea_borderless papersize="custom_canon_89x127mm">2234,3165</ivec:printarea_borderless>
+<ivec:printarea_borderless papersize="custom_canon_127x178mm">3132,4370</ivec:printarea_borderless>
+<ivec:printarea_borderless papersize="custom_canon_127x127mm">3132,3165</ivec:printarea_borderless>
+<ivec:margin_border papersize="na_index-4x6_4x6in">300,340,500,340</ivec:margin_border>
+<ivec:margin_border papersize="na_5x7_5x7in">300,340,500,340</ivec:margin_border>
+<ivec:margin_border papersize="na_letter_8.5x11in">300,640,500,630</ivec:margin_border>
+<ivec:margin_border papersize="iso_a5_148x210mm">300,340,500,340</ivec:margin_border>
+<ivec:margin_border papersize="iso_a4_210x297mm">300,340,500,340</ivec:margin_border>
+<ivec:margin_border papersize="jis_b5_182x257mm">300,340,500,340</ivec:margin_border>
+<ivec:margin_border papersize="jpn_hagaki_100x148mm">300,340,500,340</ivec:margin_border>
+<ivec:margin_border papersize="custom_canon_89x127mm">300,340,500,340</ivec:margin_border>
+<ivec:margin_border papersize="custom_canon_127x178mm">300,340,500,340</ivec:margin_border>
+<ivec:margin_border papersize="custom_canon_127x127mm">600,600,600,600</ivec:margin_border>
+<ivec:margin_border papersize="na_legal_8.5x14in">300,640,500,630</ivec:margin_border>
+<ivec:margin_borderless papersize="na_index-4x6_4x6in">-200,-280,-500,-280</ivec:margin_borderless>
+<ivec:margin_borderless papersize="na_5x7_5x7in">-200,-280,-500,-280</ivec:margin_borderless>
+<ivec:margin_borderless papersize="jpn_hagaki_100x148mm">-200,-280,-500,-280</ivec:margin_borderless>
+<ivec:margin_borderless papersize="custom_canon_89x127mm">-200,-280,-500,-280</ivec:margin_borderless>
+<ivec:margin_borderless papersize="custom_canon_127x178mm">-200,-280,-500,-280</ivec:margin_borderless>
+<ivec:margin_borderless papersize="custom_canon_127x127mm">-200,-280,-500,-280</ivec:margin_borderless>
+<ivec:papertype>stationery,photographic,custom-media-type-canon-3,custom-media-type-canon-11,custom-media-type-canon-12,custom-media-type-canon-14</ivec:papertype>
+<ivec:borderlessprint papertype="stationery">OFF</ivec:borderlessprint>
+<ivec:borderlessprint papertype="photographic">ON,OFF</ivec:borderlessprint>
+<ivec:borderlessprint papertype="custom-media-type-canon-3">ON,OFF</ivec:borderlessprint>
+<ivec:borderlessprint papertype="custom-media-type-canon-11">ON,OFF</ivec:borderlessprint>
+<ivec:borderlessprint papertype="custom-media-type-canon-12">ON,OFF</ivec:borderlessprint>
+<ivec:borderlessprint papertype="custom-media-type-canon-14">ON,OFF</ivec:borderlessprint>
+<ivec:printcolormode papertype="stationery">color,monochrome</ivec:printcolormode>
+<ivec:printcolormode papertype="photographic">color,monochrome</ivec:printcolormode>
+<ivec:printcolormode papertype="custom-media-type-canon-3">color,monochrome</ivec:printcolormode>
+<ivec:printcolormode papertype="custom-media-type-canon-11">color,monochrome</ivec:printcolormode>
+<ivec:printcolormode papertype="custom-media-type-canon-12">color,monochrome</ivec:printcolormode>
+<ivec:printcolormode papertype="custom-media-type-canon-14">color,monochrome</ivec:printcolormode>
+<vcn:nextpage>ON,OFF</vcn:nextpage>
+<ivec:physicalinputbin>inputbin_p1</ivec:physicalinputbin>
+<ivec:physicalinputbinid physicalinputbin="inputbin_p1">AUTO</ivec:physicalinputbinid>
+<ivec:inputbin_logical_name physicalinputbin="inputbin_p1">asf_1</ivec:inputbin_logical_name>
+<ivec:printquality type="simple">auto,best,normal,fast_draft</ivec:printquality>
+<ivec:available_printquality_dependent>papertype</ivec:available_printquality_dependent>
+<ivec:available_printquality_base>auto,best,normal</ivec:available_printquality_base>
+<ivec:available_printquality papertype="stationery">auto,best,normal,fast_draft</ivec:available_printquality>
+<ivec:resolution_dependent>printquality,papertype</ivec:resolution_dependent>
+<ivec:resolution_base>600,600</ivec:resolution_base>
+<ivec:resolution printquality="fast_draft" papertype="stationery">300,300</ivec:resolution>
+<vcn:mediamap papertype="custom-media-type-canon-37">
+<vcn:front>custom-media-type-canon-12</vcn:front>
+<vcn:back>custom-media-type-canon-11</vcn:back>
+</vcn:mediamap>
+<vcn:mediamap papertype="custom-media-type-canon-39">
+<vcn:front>custom-media-type-canon-12</vcn:front>
+<vcn:back>custom-media-type-canon-14</vcn:back>
+</vcn:mediamap>
+<ivec:impression_num/>
+<ivec:continue>ON,OFF</ivec:continue>
+<vcn:capm_info>
+<vcn:loadingmediatype_capm>auto,stationery,photographic</vcn:loadingmediatype_capm>
+<vcn:papergap_capm>auto</vcn:papergap_capm>
+</vcn:capm_info>
+<vcn:rrc/>
+<vcn:hrc/>
+</ivec:param_set>
+</ivec:contents>
+</cmd>
